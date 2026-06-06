@@ -1,0 +1,8 @@
+tensorflow
+torch
+torchvision
+timm
+numpy
+pandas
+matplotlib
+scikit-learn
